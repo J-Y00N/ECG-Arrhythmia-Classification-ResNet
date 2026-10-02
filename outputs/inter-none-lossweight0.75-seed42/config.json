@@ -1,6 +1,6 @@
 {
   "protocol": "inter",
-  "output_dir": "_check/beta0.75",
+  "output_dir": "outputs/inter-none-lossweight0.75-seed42",
   "data_dir": "data",
   "strict_disjoint": false,
   "validation_size": 0.2,
